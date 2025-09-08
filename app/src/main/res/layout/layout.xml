@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/linearLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#009688"
+    android:gravity="top"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:id="@+id/mainTxt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="SELinux Checker"
+        android:textAlignment="center"
+        android:textAppearance="@android:style/TextAppearance.Material.Large"
+        android:textColor="#FFFFFF"
+        android:textSize="38sp" />
+
+    <TextView
+        android:id="@+id/statustxt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:background="#009688"
+        android:text="SELinux Checker"
+        android:textAlignment="center"
+        android:textAppearance="@android:style/TextAppearance.Material.Large"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/changestat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="200dp"
+        android:layout_marginEnd="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"
+        android:backgroundTint="#3F51B5"
+        android:onClick="onClick"
+        android:textColor="#FFFFFF"
+        android:text="Default text" />
+
+    <TextView
+        android:id="@+id/infotxt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="150dp"
+        android:layout_marginRight="5dp"
+        android:text="Info: SELinux is a security mechanism in the Linux kernel which prevents programs and services from accessing important system directories or files, in order to minimize damage from malware. Android is based on the Linux kernel, so it comes with SELinux by default. A good implementation of SELinux will result in a secure phone."
+        android:textAlignment="textStart"
+        android:textAppearance="@android:style/TextAppearance.Material.Small"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
