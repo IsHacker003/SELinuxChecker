@@ -14,25 +14,12 @@ class MainActivity : Activity(), View.OnClickListener {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.layout)
-        if (!isSelinuxPermissive()) {
-            val statustxt: TextView = findViewById(R.id.statustxt)
-            statustxt.text = "Status: Enforcing"
-            val mButton: Button = findViewById(R.id.changestat)
-            mButton.text = "Change to Permissive (root needed)"
-            statustxt.setTextColor(Color.parseColor("#c70808"))
-        }
-        else {
-            val statustxt: TextView = findViewById(R.id.statustxt)
-            statustxt.text = "Status: Permissive"
-            val mButton: Button = findViewById(R.id.changestat)
-            mButton.text = "Change to Enforcing (root needed)"
-            statustxt.setTextColor(Color.parseColor("#0edb0b"))
-        }
+        showStatus()
     }
 
     override fun onResume() {
         super.onResume()
-        isSelinuxPermissive()
+        showStatus()
     }
 
     override fun onClick(v: View?) {
@@ -64,6 +51,22 @@ class MainActivity : Activity(), View.OnClickListener {
         } catch (e: IOException) {
             e.printStackTrace()
             false
+        }
+    }
+    private fun showStatus() {
+        if (!isSelinuxPermissive()) {
+            val statustxt: TextView = findViewById(R.id.statustxt)
+            statustxt.text = "Status: Enforcing"
+            val mButton: Button = findViewById(R.id.changestat)
+            mButton.text = "Change to Permissive (root needed)"
+            statustxt.setTextColor(Color.parseColor("#c70808"))
+        }
+        else {
+            val statustxt: TextView = findViewById(R.id.statustxt)
+            statustxt.text = "Status: Permissive"
+            val mButton: Button = findViewById(R.id.changestat)
+            mButton.text = "Change to Enforcing (root needed)"
+            statustxt.setTextColor(Color.parseColor("#0edb0b"))
         }
     }
 
