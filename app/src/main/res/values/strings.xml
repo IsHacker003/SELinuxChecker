@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">SELinux Checker</string>
+    <string name="info_text_selinux">Info: SELinux is a security mechanism in the Linux kernel which prevents programs and services from accessing important system directories or files, in order to minimize damage from malware. Android is based on the Linux kernel, so it comes with SELinux by default. A good implementation of SELinux will result in a secure phone.</string>
 </resources>

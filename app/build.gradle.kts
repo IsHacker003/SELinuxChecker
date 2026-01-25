@@ -40,5 +40,5 @@ android {
 }
 
 dependencies {
-
+    implementation("com.intuit.ssp:ssp-android:1.1.1")
 }

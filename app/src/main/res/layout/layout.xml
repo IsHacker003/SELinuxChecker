@@ -50,9 +50,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginLeft="5dp"
-        android:layout_marginTop="150dp"
+        android:layout_marginTop="@dimen/_100ssp"
         android:layout_marginRight="5dp"
-        android:text="Info: SELinux is a security mechanism in the Linux kernel which prevents programs and services from accessing important system directories or files, in order to minimize damage from malware. Android is based on the Linux kernel, so it comes with SELinux by default. A good implementation of SELinux will result in a secure phone."
+        android:text="@string/info_text_selinux"
         android:textAlignment="textStart"
         android:textAppearance="@android:style/TextAppearance.Material.Small"
         android:textColor="#FFFFFF" />
