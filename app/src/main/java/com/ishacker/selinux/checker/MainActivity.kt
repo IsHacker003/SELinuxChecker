@@ -14,12 +14,12 @@ class MainActivity : Activity(), View.OnClickListener {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.layout)
-        showStatus()
+        updateSelinuxStatus()
     }
 
     override fun onResume() {
         super.onResume()
-        showStatus()
+        updateSelinuxStatus()
     }
 
     override fun onClick(v: View?) {
@@ -53,7 +53,7 @@ class MainActivity : Activity(), View.OnClickListener {
             false
         }
     }
-    private fun showStatus() {
+    private fun updateSelinuxStatus() {
         if (!isSelinuxPermissive()) {
             val statustxt: TextView = findViewById(R.id.statustxt)
             statustxt.text = "Status: Enforcing"
